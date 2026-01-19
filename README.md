@@ -10,19 +10,12 @@ A comprehensive, full-stack Gym Management Web Application featuring separate pa
 *   **Payments**: Integrated simulation for JazzCash and SadaPay.
 
 ## 🛠️ Installation & Setup
-
-1.  **Clone the repository**:
-    ```bash
-    git clone https://github.com/ZareenFatima-tech/Iron-Pluse.git
-    cd Iron-Pluse
-    ```
-
-2.  **Install Dependencies**:
+1. **Install Dependencies**:
     ```bash
     npm install
     ```
 
-3.  **Start the Server**:
+2.  **Start the Server**:
     ```bash
     node server.js
     ```
